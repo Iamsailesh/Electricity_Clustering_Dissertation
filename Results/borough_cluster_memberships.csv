@@ -1,0 +1,661 @@
+Representation,Algorithm,Number of Clusters,Borough,Cluster
+Absolute,K-Means,2,Barking and Dagenham,0
+Absolute,K-Means,2,Barnet,0
+Absolute,K-Means,2,Bexley,0
+Absolute,K-Means,2,Brent,0
+Absolute,K-Means,2,Bromley,0
+Absolute,K-Means,2,Camden,0
+Absolute,K-Means,2,City of London,1
+Absolute,K-Means,2,Croydon,0
+Absolute,K-Means,2,Ealing,0
+Absolute,K-Means,2,Enfield,0
+Absolute,K-Means,2,Greenwich,0
+Absolute,K-Means,2,Hackney,0
+Absolute,K-Means,2,Hammersmith and Fulham,0
+Absolute,K-Means,2,Haringey,0
+Absolute,K-Means,2,Harrow,0
+Absolute,K-Means,2,Havering,0
+Absolute,K-Means,2,Hillingdon,0
+Absolute,K-Means,2,Hounslow,0
+Absolute,K-Means,2,Islington,0
+Absolute,K-Means,2,Kensington and Chelsea,0
+Absolute,K-Means,2,Kingston upon Thames,0
+Absolute,K-Means,2,Lambeth,0
+Absolute,K-Means,2,Lewisham,0
+Absolute,K-Means,2,Merton,0
+Absolute,K-Means,2,Newham,0
+Absolute,K-Means,2,Redbridge,0
+Absolute,K-Means,2,Richmond upon Thames,0
+Absolute,K-Means,2,Southwark,0
+Absolute,K-Means,2,Sutton,0
+Absolute,K-Means,2,Tower Hamlets,0
+Absolute,K-Means,2,Waltham Forest,0
+Absolute,K-Means,2,Wandsworth,0
+Absolute,K-Means,2,Westminster,0
+Absolute,K-Means,3,Barking and Dagenham,0
+Absolute,K-Means,3,Barnet,2
+Absolute,K-Means,3,Bexley,2
+Absolute,K-Means,3,Brent,2
+Absolute,K-Means,3,Bromley,2
+Absolute,K-Means,3,Camden,0
+Absolute,K-Means,3,City of London,1
+Absolute,K-Means,3,Croydon,2
+Absolute,K-Means,3,Ealing,2
+Absolute,K-Means,3,Enfield,2
+Absolute,K-Means,3,Greenwich,0
+Absolute,K-Means,3,Hackney,0
+Absolute,K-Means,3,Hammersmith and Fulham,0
+Absolute,K-Means,3,Haringey,0
+Absolute,K-Means,3,Harrow,2
+Absolute,K-Means,3,Havering,2
+Absolute,K-Means,3,Hillingdon,2
+Absolute,K-Means,3,Hounslow,2
+Absolute,K-Means,3,Islington,0
+Absolute,K-Means,3,Kensington and Chelsea,2
+Absolute,K-Means,3,Kingston upon Thames,2
+Absolute,K-Means,3,Lambeth,0
+Absolute,K-Means,3,Lewisham,0
+Absolute,K-Means,3,Merton,2
+Absolute,K-Means,3,Newham,0
+Absolute,K-Means,3,Redbridge,2
+Absolute,K-Means,3,Richmond upon Thames,2
+Absolute,K-Means,3,Southwark,0
+Absolute,K-Means,3,Sutton,2
+Absolute,K-Means,3,Tower Hamlets,0
+Absolute,K-Means,3,Waltham Forest,0
+Absolute,K-Means,3,Wandsworth,2
+Absolute,K-Means,3,Westminster,2
+Absolute,K-Means,4,Barking and Dagenham,3
+Absolute,K-Means,4,Barnet,1
+Absolute,K-Means,4,Bexley,0
+Absolute,K-Means,4,Brent,0
+Absolute,K-Means,4,Bromley,0
+Absolute,K-Means,4,Camden,3
+Absolute,K-Means,4,City of London,2
+Absolute,K-Means,4,Croydon,0
+Absolute,K-Means,4,Ealing,0
+Absolute,K-Means,4,Enfield,0
+Absolute,K-Means,4,Greenwich,3
+Absolute,K-Means,4,Hackney,3
+Absolute,K-Means,4,Hammersmith and Fulham,3
+Absolute,K-Means,4,Haringey,3
+Absolute,K-Means,4,Harrow,0
+Absolute,K-Means,4,Havering,0
+Absolute,K-Means,4,Hillingdon,0
+Absolute,K-Means,4,Hounslow,0
+Absolute,K-Means,4,Islington,3
+Absolute,K-Means,4,Kensington and Chelsea,1
+Absolute,K-Means,4,Kingston upon Thames,0
+Absolute,K-Means,4,Lambeth,3
+Absolute,K-Means,4,Lewisham,3
+Absolute,K-Means,4,Merton,0
+Absolute,K-Means,4,Newham,3
+Absolute,K-Means,4,Redbridge,0
+Absolute,K-Means,4,Richmond upon Thames,0
+Absolute,K-Means,4,Southwark,3
+Absolute,K-Means,4,Sutton,0
+Absolute,K-Means,4,Tower Hamlets,3
+Absolute,K-Means,4,Waltham Forest,3
+Absolute,K-Means,4,Wandsworth,0
+Absolute,K-Means,4,Westminster,1
+Absolute,K-Means,5,Barking and Dagenham,2
+Absolute,K-Means,5,Barnet,0
+Absolute,K-Means,5,Bexley,4
+Absolute,K-Means,5,Brent,4
+Absolute,K-Means,5,Bromley,4
+Absolute,K-Means,5,Camden,3
+Absolute,K-Means,5,City of London,1
+Absolute,K-Means,5,Croydon,4
+Absolute,K-Means,5,Ealing,4
+Absolute,K-Means,5,Enfield,4
+Absolute,K-Means,5,Greenwich,2
+Absolute,K-Means,5,Hackney,3
+Absolute,K-Means,5,Hammersmith and Fulham,2
+Absolute,K-Means,5,Haringey,2
+Absolute,K-Means,5,Harrow,4
+Absolute,K-Means,5,Havering,4
+Absolute,K-Means,5,Hillingdon,4
+Absolute,K-Means,5,Hounslow,4
+Absolute,K-Means,5,Islington,3
+Absolute,K-Means,5,Kensington and Chelsea,0
+Absolute,K-Means,5,Kingston upon Thames,4
+Absolute,K-Means,5,Lambeth,3
+Absolute,K-Means,5,Lewisham,3
+Absolute,K-Means,5,Merton,4
+Absolute,K-Means,5,Newham,2
+Absolute,K-Means,5,Redbridge,4
+Absolute,K-Means,5,Richmond upon Thames,4
+Absolute,K-Means,5,Southwark,2
+Absolute,K-Means,5,Sutton,4
+Absolute,K-Means,5,Tower Hamlets,2
+Absolute,K-Means,5,Waltham Forest,2
+Absolute,K-Means,5,Wandsworth,4
+Absolute,K-Means,5,Westminster,0
+Absolute,K-Means,6,Barking and Dagenham,4
+Absolute,K-Means,6,Barnet,0
+Absolute,K-Means,6,Bexley,5
+Absolute,K-Means,6,Brent,5
+Absolute,K-Means,6,Bromley,0
+Absolute,K-Means,6,Camden,2
+Absolute,K-Means,6,City of London,1
+Absolute,K-Means,6,Croydon,5
+Absolute,K-Means,6,Ealing,5
+Absolute,K-Means,6,Enfield,5
+Absolute,K-Means,6,Greenwich,4
+Absolute,K-Means,6,Hackney,2
+Absolute,K-Means,6,Hammersmith and Fulham,4
+Absolute,K-Means,6,Haringey,4
+Absolute,K-Means,6,Harrow,0
+Absolute,K-Means,6,Havering,0
+Absolute,K-Means,6,Hillingdon,0
+Absolute,K-Means,6,Hounslow,5
+Absolute,K-Means,6,Islington,2
+Absolute,K-Means,6,Kensington and Chelsea,3
+Absolute,K-Means,6,Kingston upon Thames,5
+Absolute,K-Means,6,Lambeth,2
+Absolute,K-Means,6,Lewisham,2
+Absolute,K-Means,6,Merton,5
+Absolute,K-Means,6,Newham,4
+Absolute,K-Means,6,Redbridge,5
+Absolute,K-Means,6,Richmond upon Thames,0
+Absolute,K-Means,6,Southwark,4
+Absolute,K-Means,6,Sutton,0
+Absolute,K-Means,6,Tower Hamlets,4
+Absolute,K-Means,6,Waltham Forest,4
+Absolute,K-Means,6,Wandsworth,5
+Absolute,K-Means,6,Westminster,0
+Absolute,Agglomerative,2,Barking and Dagenham,0
+Absolute,Agglomerative,2,Barnet,0
+Absolute,Agglomerative,2,Bexley,0
+Absolute,Agglomerative,2,Brent,0
+Absolute,Agglomerative,2,Bromley,0
+Absolute,Agglomerative,2,Camden,0
+Absolute,Agglomerative,2,City of London,1
+Absolute,Agglomerative,2,Croydon,0
+Absolute,Agglomerative,2,Ealing,0
+Absolute,Agglomerative,2,Enfield,0
+Absolute,Agglomerative,2,Greenwich,0
+Absolute,Agglomerative,2,Hackney,0
+Absolute,Agglomerative,2,Hammersmith and Fulham,0
+Absolute,Agglomerative,2,Haringey,0
+Absolute,Agglomerative,2,Harrow,0
+Absolute,Agglomerative,2,Havering,0
+Absolute,Agglomerative,2,Hillingdon,0
+Absolute,Agglomerative,2,Hounslow,0
+Absolute,Agglomerative,2,Islington,0
+Absolute,Agglomerative,2,Kensington and Chelsea,0
+Absolute,Agglomerative,2,Kingston upon Thames,0
+Absolute,Agglomerative,2,Lambeth,0
+Absolute,Agglomerative,2,Lewisham,0
+Absolute,Agglomerative,2,Merton,0
+Absolute,Agglomerative,2,Newham,0
+Absolute,Agglomerative,2,Redbridge,0
+Absolute,Agglomerative,2,Richmond upon Thames,0
+Absolute,Agglomerative,2,Southwark,0
+Absolute,Agglomerative,2,Sutton,0
+Absolute,Agglomerative,2,Tower Hamlets,0
+Absolute,Agglomerative,2,Waltham Forest,0
+Absolute,Agglomerative,2,Wandsworth,0
+Absolute,Agglomerative,2,Westminster,0
+Absolute,Agglomerative,3,Barking and Dagenham,2
+Absolute,Agglomerative,3,Barnet,0
+Absolute,Agglomerative,3,Bexley,0
+Absolute,Agglomerative,3,Brent,0
+Absolute,Agglomerative,3,Bromley,0
+Absolute,Agglomerative,3,Camden,2
+Absolute,Agglomerative,3,City of London,1
+Absolute,Agglomerative,3,Croydon,0
+Absolute,Agglomerative,3,Ealing,0
+Absolute,Agglomerative,3,Enfield,0
+Absolute,Agglomerative,3,Greenwich,2
+Absolute,Agglomerative,3,Hackney,2
+Absolute,Agglomerative,3,Hammersmith and Fulham,2
+Absolute,Agglomerative,3,Haringey,2
+Absolute,Agglomerative,3,Harrow,0
+Absolute,Agglomerative,3,Havering,0
+Absolute,Agglomerative,3,Hillingdon,0
+Absolute,Agglomerative,3,Hounslow,0
+Absolute,Agglomerative,3,Islington,2
+Absolute,Agglomerative,3,Kensington and Chelsea,0
+Absolute,Agglomerative,3,Kingston upon Thames,0
+Absolute,Agglomerative,3,Lambeth,2
+Absolute,Agglomerative,3,Lewisham,2
+Absolute,Agglomerative,3,Merton,0
+Absolute,Agglomerative,3,Newham,2
+Absolute,Agglomerative,3,Redbridge,0
+Absolute,Agglomerative,3,Richmond upon Thames,0
+Absolute,Agglomerative,3,Southwark,2
+Absolute,Agglomerative,3,Sutton,0
+Absolute,Agglomerative,3,Tower Hamlets,2
+Absolute,Agglomerative,3,Waltham Forest,2
+Absolute,Agglomerative,3,Wandsworth,0
+Absolute,Agglomerative,3,Westminster,0
+Absolute,Agglomerative,4,Barking and Dagenham,0
+Absolute,Agglomerative,4,Barnet,2
+Absolute,Agglomerative,4,Bexley,2
+Absolute,Agglomerative,4,Brent,2
+Absolute,Agglomerative,4,Bromley,2
+Absolute,Agglomerative,4,Camden,0
+Absolute,Agglomerative,4,City of London,3
+Absolute,Agglomerative,4,Croydon,2
+Absolute,Agglomerative,4,Ealing,2
+Absolute,Agglomerative,4,Enfield,2
+Absolute,Agglomerative,4,Greenwich,0
+Absolute,Agglomerative,4,Hackney,0
+Absolute,Agglomerative,4,Hammersmith and Fulham,0
+Absolute,Agglomerative,4,Haringey,0
+Absolute,Agglomerative,4,Harrow,2
+Absolute,Agglomerative,4,Havering,2
+Absolute,Agglomerative,4,Hillingdon,2
+Absolute,Agglomerative,4,Hounslow,2
+Absolute,Agglomerative,4,Islington,0
+Absolute,Agglomerative,4,Kensington and Chelsea,1
+Absolute,Agglomerative,4,Kingston upon Thames,2
+Absolute,Agglomerative,4,Lambeth,0
+Absolute,Agglomerative,4,Lewisham,0
+Absolute,Agglomerative,4,Merton,2
+Absolute,Agglomerative,4,Newham,0
+Absolute,Agglomerative,4,Redbridge,2
+Absolute,Agglomerative,4,Richmond upon Thames,2
+Absolute,Agglomerative,4,Southwark,0
+Absolute,Agglomerative,4,Sutton,2
+Absolute,Agglomerative,4,Tower Hamlets,0
+Absolute,Agglomerative,4,Waltham Forest,0
+Absolute,Agglomerative,4,Wandsworth,2
+Absolute,Agglomerative,4,Westminster,2
+Absolute,Agglomerative,5,Barking and Dagenham,2
+Absolute,Agglomerative,5,Barnet,0
+Absolute,Agglomerative,5,Bexley,0
+Absolute,Agglomerative,5,Brent,0
+Absolute,Agglomerative,5,Bromley,0
+Absolute,Agglomerative,5,Camden,1
+Absolute,Agglomerative,5,City of London,3
+Absolute,Agglomerative,5,Croydon,0
+Absolute,Agglomerative,5,Ealing,0
+Absolute,Agglomerative,5,Enfield,0
+Absolute,Agglomerative,5,Greenwich,2
+Absolute,Agglomerative,5,Hackney,1
+Absolute,Agglomerative,5,Hammersmith and Fulham,2
+Absolute,Agglomerative,5,Haringey,2
+Absolute,Agglomerative,5,Harrow,0
+Absolute,Agglomerative,5,Havering,0
+Absolute,Agglomerative,5,Hillingdon,0
+Absolute,Agglomerative,5,Hounslow,0
+Absolute,Agglomerative,5,Islington,1
+Absolute,Agglomerative,5,Kensington and Chelsea,4
+Absolute,Agglomerative,5,Kingston upon Thames,0
+Absolute,Agglomerative,5,Lambeth,1
+Absolute,Agglomerative,5,Lewisham,1
+Absolute,Agglomerative,5,Merton,0
+Absolute,Agglomerative,5,Newham,2
+Absolute,Agglomerative,5,Redbridge,0
+Absolute,Agglomerative,5,Richmond upon Thames,0
+Absolute,Agglomerative,5,Southwark,2
+Absolute,Agglomerative,5,Sutton,0
+Absolute,Agglomerative,5,Tower Hamlets,2
+Absolute,Agglomerative,5,Waltham Forest,2
+Absolute,Agglomerative,5,Wandsworth,0
+Absolute,Agglomerative,5,Westminster,0
+Absolute,Agglomerative,6,Barking and Dagenham,5
+Absolute,Agglomerative,6,Barnet,2
+Absolute,Agglomerative,6,Bexley,0
+Absolute,Agglomerative,6,Brent,0
+Absolute,Agglomerative,6,Bromley,2
+Absolute,Agglomerative,6,Camden,1
+Absolute,Agglomerative,6,City of London,3
+Absolute,Agglomerative,6,Croydon,0
+Absolute,Agglomerative,6,Ealing,0
+Absolute,Agglomerative,6,Enfield,0
+Absolute,Agglomerative,6,Greenwich,5
+Absolute,Agglomerative,6,Hackney,1
+Absolute,Agglomerative,6,Hammersmith and Fulham,5
+Absolute,Agglomerative,6,Haringey,5
+Absolute,Agglomerative,6,Harrow,2
+Absolute,Agglomerative,6,Havering,0
+Absolute,Agglomerative,6,Hillingdon,2
+Absolute,Agglomerative,6,Hounslow,0
+Absolute,Agglomerative,6,Islington,1
+Absolute,Agglomerative,6,Kensington and Chelsea,4
+Absolute,Agglomerative,6,Kingston upon Thames,2
+Absolute,Agglomerative,6,Lambeth,1
+Absolute,Agglomerative,6,Lewisham,1
+Absolute,Agglomerative,6,Merton,0
+Absolute,Agglomerative,6,Newham,5
+Absolute,Agglomerative,6,Redbridge,0
+Absolute,Agglomerative,6,Richmond upon Thames,2
+Absolute,Agglomerative,6,Southwark,5
+Absolute,Agglomerative,6,Sutton,2
+Absolute,Agglomerative,6,Tower Hamlets,5
+Absolute,Agglomerative,6,Waltham Forest,5
+Absolute,Agglomerative,6,Wandsworth,0
+Absolute,Agglomerative,6,Westminster,2
+Standardised,K-Means,2,Barking and Dagenham,0
+Standardised,K-Means,2,Barnet,0
+Standardised,K-Means,2,Bexley,0
+Standardised,K-Means,2,Brent,0
+Standardised,K-Means,2,Bromley,0
+Standardised,K-Means,2,Camden,0
+Standardised,K-Means,2,City of London,1
+Standardised,K-Means,2,Croydon,0
+Standardised,K-Means,2,Ealing,0
+Standardised,K-Means,2,Enfield,0
+Standardised,K-Means,2,Greenwich,0
+Standardised,K-Means,2,Hackney,0
+Standardised,K-Means,2,Hammersmith and Fulham,0
+Standardised,K-Means,2,Haringey,0
+Standardised,K-Means,2,Harrow,0
+Standardised,K-Means,2,Havering,0
+Standardised,K-Means,2,Hillingdon,0
+Standardised,K-Means,2,Hounslow,0
+Standardised,K-Means,2,Islington,0
+Standardised,K-Means,2,Kensington and Chelsea,1
+Standardised,K-Means,2,Kingston upon Thames,0
+Standardised,K-Means,2,Lambeth,0
+Standardised,K-Means,2,Lewisham,0
+Standardised,K-Means,2,Merton,1
+Standardised,K-Means,2,Newham,0
+Standardised,K-Means,2,Redbridge,0
+Standardised,K-Means,2,Richmond upon Thames,0
+Standardised,K-Means,2,Southwark,0
+Standardised,K-Means,2,Sutton,0
+Standardised,K-Means,2,Tower Hamlets,0
+Standardised,K-Means,2,Waltham Forest,0
+Standardised,K-Means,2,Wandsworth,0
+Standardised,K-Means,2,Westminster,1
+Standardised,K-Means,3,Barking and Dagenham,1
+Standardised,K-Means,3,Barnet,1
+Standardised,K-Means,3,Bexley,1
+Standardised,K-Means,3,Brent,1
+Standardised,K-Means,3,Bromley,1
+Standardised,K-Means,3,Camden,1
+Standardised,K-Means,3,City of London,0
+Standardised,K-Means,3,Croydon,1
+Standardised,K-Means,3,Ealing,1
+Standardised,K-Means,3,Enfield,1
+Standardised,K-Means,3,Greenwich,1
+Standardised,K-Means,3,Hackney,1
+Standardised,K-Means,3,Hammersmith and Fulham,1
+Standardised,K-Means,3,Haringey,1
+Standardised,K-Means,3,Harrow,1
+Standardised,K-Means,3,Havering,1
+Standardised,K-Means,3,Hillingdon,1
+Standardised,K-Means,3,Hounslow,1
+Standardised,K-Means,3,Islington,1
+Standardised,K-Means,3,Kensington and Chelsea,2
+Standardised,K-Means,3,Kingston upon Thames,1
+Standardised,K-Means,3,Lambeth,1
+Standardised,K-Means,3,Lewisham,1
+Standardised,K-Means,3,Merton,2
+Standardised,K-Means,3,Newham,1
+Standardised,K-Means,3,Redbridge,1
+Standardised,K-Means,3,Richmond upon Thames,1
+Standardised,K-Means,3,Southwark,1
+Standardised,K-Means,3,Sutton,1
+Standardised,K-Means,3,Tower Hamlets,1
+Standardised,K-Means,3,Waltham Forest,1
+Standardised,K-Means,3,Wandsworth,1
+Standardised,K-Means,3,Westminster,2
+Standardised,K-Means,4,Barking and Dagenham,0
+Standardised,K-Means,4,Barnet,3
+Standardised,K-Means,4,Bexley,3
+Standardised,K-Means,4,Brent,0
+Standardised,K-Means,4,Bromley,3
+Standardised,K-Means,4,Camden,3
+Standardised,K-Means,4,City of London,2
+Standardised,K-Means,4,Croydon,3
+Standardised,K-Means,4,Ealing,0
+Standardised,K-Means,4,Enfield,0
+Standardised,K-Means,4,Greenwich,0
+Standardised,K-Means,4,Hackney,0
+Standardised,K-Means,4,Hammersmith and Fulham,0
+Standardised,K-Means,4,Haringey,0
+Standardised,K-Means,4,Harrow,3
+Standardised,K-Means,4,Havering,0
+Standardised,K-Means,4,Hillingdon,3
+Standardised,K-Means,4,Hounslow,0
+Standardised,K-Means,4,Islington,0
+Standardised,K-Means,4,Kensington and Chelsea,1
+Standardised,K-Means,4,Kingston upon Thames,3
+Standardised,K-Means,4,Lambeth,0
+Standardised,K-Means,4,Lewisham,0
+Standardised,K-Means,4,Merton,1
+Standardised,K-Means,4,Newham,0
+Standardised,K-Means,4,Redbridge,3
+Standardised,K-Means,4,Richmond upon Thames,3
+Standardised,K-Means,4,Southwark,3
+Standardised,K-Means,4,Sutton,3
+Standardised,K-Means,4,Tower Hamlets,0
+Standardised,K-Means,4,Waltham Forest,0
+Standardised,K-Means,4,Wandsworth,0
+Standardised,K-Means,4,Westminster,1
+Standardised,K-Means,5,Barking and Dagenham,3
+Standardised,K-Means,5,Barnet,0
+Standardised,K-Means,5,Bexley,0
+Standardised,K-Means,5,Brent,3
+Standardised,K-Means,5,Bromley,0
+Standardised,K-Means,5,Camden,4
+Standardised,K-Means,5,City of London,1
+Standardised,K-Means,5,Croydon,0
+Standardised,K-Means,5,Ealing,0
+Standardised,K-Means,5,Enfield,3
+Standardised,K-Means,5,Greenwich,3
+Standardised,K-Means,5,Hackney,3
+Standardised,K-Means,5,Hammersmith and Fulham,3
+Standardised,K-Means,5,Haringey,3
+Standardised,K-Means,5,Harrow,0
+Standardised,K-Means,5,Havering,0
+Standardised,K-Means,5,Hillingdon,0
+Standardised,K-Means,5,Hounslow,3
+Standardised,K-Means,5,Islington,3
+Standardised,K-Means,5,Kensington and Chelsea,2
+Standardised,K-Means,5,Kingston upon Thames,4
+Standardised,K-Means,5,Lambeth,0
+Standardised,K-Means,5,Lewisham,0
+Standardised,K-Means,5,Merton,2
+Standardised,K-Means,5,Newham,3
+Standardised,K-Means,5,Redbridge,0
+Standardised,K-Means,5,Richmond upon Thames,4
+Standardised,K-Means,5,Southwark,4
+Standardised,K-Means,5,Sutton,4
+Standardised,K-Means,5,Tower Hamlets,3
+Standardised,K-Means,5,Waltham Forest,3
+Standardised,K-Means,5,Wandsworth,0
+Standardised,K-Means,5,Westminster,2
+Standardised,K-Means,6,Barking and Dagenham,0
+Standardised,K-Means,6,Barnet,5
+Standardised,K-Means,6,Bexley,5
+Standardised,K-Means,6,Brent,0
+Standardised,K-Means,6,Bromley,5
+Standardised,K-Means,6,Camden,3
+Standardised,K-Means,6,City of London,1
+Standardised,K-Means,6,Croydon,5
+Standardised,K-Means,6,Ealing,5
+Standardised,K-Means,6,Enfield,0
+Standardised,K-Means,6,Greenwich,0
+Standardised,K-Means,6,Hackney,0
+Standardised,K-Means,6,Hammersmith and Fulham,0
+Standardised,K-Means,6,Haringey,0
+Standardised,K-Means,6,Harrow,5
+Standardised,K-Means,6,Havering,5
+Standardised,K-Means,6,Hillingdon,5
+Standardised,K-Means,6,Hounslow,0
+Standardised,K-Means,6,Islington,0
+Standardised,K-Means,6,Kensington and Chelsea,2
+Standardised,K-Means,6,Kingston upon Thames,3
+Standardised,K-Means,6,Lambeth,5
+Standardised,K-Means,6,Lewisham,5
+Standardised,K-Means,6,Merton,4
+Standardised,K-Means,6,Newham,0
+Standardised,K-Means,6,Redbridge,5
+Standardised,K-Means,6,Richmond upon Thames,3
+Standardised,K-Means,6,Southwark,3
+Standardised,K-Means,6,Sutton,3
+Standardised,K-Means,6,Tower Hamlets,0
+Standardised,K-Means,6,Waltham Forest,0
+Standardised,K-Means,6,Wandsworth,5
+Standardised,K-Means,6,Westminster,2
+Standardised,Agglomerative,2,Barking and Dagenham,1
+Standardised,Agglomerative,2,Barnet,1
+Standardised,Agglomerative,2,Bexley,1
+Standardised,Agglomerative,2,Brent,1
+Standardised,Agglomerative,2,Bromley,1
+Standardised,Agglomerative,2,Camden,1
+Standardised,Agglomerative,2,City of London,0
+Standardised,Agglomerative,2,Croydon,1
+Standardised,Agglomerative,2,Ealing,1
+Standardised,Agglomerative,2,Enfield,1
+Standardised,Agglomerative,2,Greenwich,1
+Standardised,Agglomerative,2,Hackney,1
+Standardised,Agglomerative,2,Hammersmith and Fulham,1
+Standardised,Agglomerative,2,Haringey,1
+Standardised,Agglomerative,2,Harrow,1
+Standardised,Agglomerative,2,Havering,1
+Standardised,Agglomerative,2,Hillingdon,1
+Standardised,Agglomerative,2,Hounslow,1
+Standardised,Agglomerative,2,Islington,1
+Standardised,Agglomerative,2,Kensington and Chelsea,0
+Standardised,Agglomerative,2,Kingston upon Thames,1
+Standardised,Agglomerative,2,Lambeth,1
+Standardised,Agglomerative,2,Lewisham,1
+Standardised,Agglomerative,2,Merton,0
+Standardised,Agglomerative,2,Newham,1
+Standardised,Agglomerative,2,Redbridge,1
+Standardised,Agglomerative,2,Richmond upon Thames,1
+Standardised,Agglomerative,2,Southwark,1
+Standardised,Agglomerative,2,Sutton,1
+Standardised,Agglomerative,2,Tower Hamlets,1
+Standardised,Agglomerative,2,Waltham Forest,1
+Standardised,Agglomerative,2,Wandsworth,1
+Standardised,Agglomerative,2,Westminster,0
+Standardised,Agglomerative,3,Barking and Dagenham,0
+Standardised,Agglomerative,3,Barnet,0
+Standardised,Agglomerative,3,Bexley,0
+Standardised,Agglomerative,3,Brent,0
+Standardised,Agglomerative,3,Bromley,0
+Standardised,Agglomerative,3,Camden,0
+Standardised,Agglomerative,3,City of London,2
+Standardised,Agglomerative,3,Croydon,0
+Standardised,Agglomerative,3,Ealing,0
+Standardised,Agglomerative,3,Enfield,0
+Standardised,Agglomerative,3,Greenwich,0
+Standardised,Agglomerative,3,Hackney,0
+Standardised,Agglomerative,3,Hammersmith and Fulham,0
+Standardised,Agglomerative,3,Haringey,0
+Standardised,Agglomerative,3,Harrow,0
+Standardised,Agglomerative,3,Havering,0
+Standardised,Agglomerative,3,Hillingdon,0
+Standardised,Agglomerative,3,Hounslow,0
+Standardised,Agglomerative,3,Islington,0
+Standardised,Agglomerative,3,Kensington and Chelsea,1
+Standardised,Agglomerative,3,Kingston upon Thames,0
+Standardised,Agglomerative,3,Lambeth,0
+Standardised,Agglomerative,3,Lewisham,0
+Standardised,Agglomerative,3,Merton,1
+Standardised,Agglomerative,3,Newham,0
+Standardised,Agglomerative,3,Redbridge,0
+Standardised,Agglomerative,3,Richmond upon Thames,0
+Standardised,Agglomerative,3,Southwark,0
+Standardised,Agglomerative,3,Sutton,0
+Standardised,Agglomerative,3,Tower Hamlets,0
+Standardised,Agglomerative,3,Waltham Forest,0
+Standardised,Agglomerative,3,Wandsworth,0
+Standardised,Agglomerative,3,Westminster,1
+Standardised,Agglomerative,4,Barking and Dagenham,0
+Standardised,Agglomerative,4,Barnet,1
+Standardised,Agglomerative,4,Bexley,1
+Standardised,Agglomerative,4,Brent,0
+Standardised,Agglomerative,4,Bromley,1
+Standardised,Agglomerative,4,Camden,1
+Standardised,Agglomerative,4,City of London,2
+Standardised,Agglomerative,4,Croydon,1
+Standardised,Agglomerative,4,Ealing,0
+Standardised,Agglomerative,4,Enfield,0
+Standardised,Agglomerative,4,Greenwich,0
+Standardised,Agglomerative,4,Hackney,0
+Standardised,Agglomerative,4,Hammersmith and Fulham,0
+Standardised,Agglomerative,4,Haringey,0
+Standardised,Agglomerative,4,Harrow,1
+Standardised,Agglomerative,4,Havering,0
+Standardised,Agglomerative,4,Hillingdon,1
+Standardised,Agglomerative,4,Hounslow,0
+Standardised,Agglomerative,4,Islington,0
+Standardised,Agglomerative,4,Kensington and Chelsea,3
+Standardised,Agglomerative,4,Kingston upon Thames,1
+Standardised,Agglomerative,4,Lambeth,0
+Standardised,Agglomerative,4,Lewisham,0
+Standardised,Agglomerative,4,Merton,3
+Standardised,Agglomerative,4,Newham,0
+Standardised,Agglomerative,4,Redbridge,1
+Standardised,Agglomerative,4,Richmond upon Thames,1
+Standardised,Agglomerative,4,Southwark,1
+Standardised,Agglomerative,4,Sutton,1
+Standardised,Agglomerative,4,Tower Hamlets,0
+Standardised,Agglomerative,4,Waltham Forest,0
+Standardised,Agglomerative,4,Wandsworth,0
+Standardised,Agglomerative,4,Westminster,3
+Standardised,Agglomerative,5,Barking and Dagenham,3
+Standardised,Agglomerative,5,Barnet,0
+Standardised,Agglomerative,5,Bexley,0
+Standardised,Agglomerative,5,Brent,4
+Standardised,Agglomerative,5,Bromley,0
+Standardised,Agglomerative,5,Camden,0
+Standardised,Agglomerative,5,City of London,2
+Standardised,Agglomerative,5,Croydon,0
+Standardised,Agglomerative,5,Ealing,3
+Standardised,Agglomerative,5,Enfield,3
+Standardised,Agglomerative,5,Greenwich,3
+Standardised,Agglomerative,5,Hackney,4
+Standardised,Agglomerative,5,Hammersmith and Fulham,3
+Standardised,Agglomerative,5,Haringey,4
+Standardised,Agglomerative,5,Harrow,0
+Standardised,Agglomerative,5,Havering,3
+Standardised,Agglomerative,5,Hillingdon,0
+Standardised,Agglomerative,5,Hounslow,3
+Standardised,Agglomerative,5,Islington,3
+Standardised,Agglomerative,5,Kensington and Chelsea,1
+Standardised,Agglomerative,5,Kingston upon Thames,0
+Standardised,Agglomerative,5,Lambeth,3
+Standardised,Agglomerative,5,Lewisham,3
+Standardised,Agglomerative,5,Merton,1
+Standardised,Agglomerative,5,Newham,4
+Standardised,Agglomerative,5,Redbridge,0
+Standardised,Agglomerative,5,Richmond upon Thames,0
+Standardised,Agglomerative,5,Southwark,0
+Standardised,Agglomerative,5,Sutton,0
+Standardised,Agglomerative,5,Tower Hamlets,3
+Standardised,Agglomerative,5,Waltham Forest,4
+Standardised,Agglomerative,5,Wandsworth,3
+Standardised,Agglomerative,5,Westminster,1
+Standardised,Agglomerative,6,Barking and Dagenham,1
+Standardised,Agglomerative,6,Barnet,2
+Standardised,Agglomerative,6,Bexley,2
+Standardised,Agglomerative,6,Brent,4
+Standardised,Agglomerative,6,Bromley,2
+Standardised,Agglomerative,6,Camden,3
+Standardised,Agglomerative,6,City of London,5
+Standardised,Agglomerative,6,Croydon,2
+Standardised,Agglomerative,6,Ealing,1
+Standardised,Agglomerative,6,Enfield,1
+Standardised,Agglomerative,6,Greenwich,1
+Standardised,Agglomerative,6,Hackney,4
+Standardised,Agglomerative,6,Hammersmith and Fulham,1
+Standardised,Agglomerative,6,Haringey,4
+Standardised,Agglomerative,6,Harrow,2
+Standardised,Agglomerative,6,Havering,1
+Standardised,Agglomerative,6,Hillingdon,2
+Standardised,Agglomerative,6,Hounslow,1
+Standardised,Agglomerative,6,Islington,1
+Standardised,Agglomerative,6,Kensington and Chelsea,0
+Standardised,Agglomerative,6,Kingston upon Thames,3
+Standardised,Agglomerative,6,Lambeth,1
+Standardised,Agglomerative,6,Lewisham,1
+Standardised,Agglomerative,6,Merton,0
+Standardised,Agglomerative,6,Newham,4
+Standardised,Agglomerative,6,Redbridge,2
+Standardised,Agglomerative,6,Richmond upon Thames,3
+Standardised,Agglomerative,6,Southwark,3
+Standardised,Agglomerative,6,Sutton,3
+Standardised,Agglomerative,6,Tower Hamlets,1
+Standardised,Agglomerative,6,Waltham Forest,4
+Standardised,Agglomerative,6,Wandsworth,1
+Standardised,Agglomerative,6,Westminster,0
